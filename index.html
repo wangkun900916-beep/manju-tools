@@ -5,7 +5,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#0b0b0c">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; img-src data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-UHdaOdMceiISrzhjZNWHwew6GJC2pSktWHdws1qEM2E=' 'strict-dynamic'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; img-src data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-NKNRm8RYlfnKF/PX80Po3DfFQ+7tBqnCY+LFC88uv+4=' 'strict-dynamic'">
 <title>漫剧文创中心 · AI 创作工具集</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect height='60' width='60' rx='13' fill='%23df3327'/%3E%3Cpath d='M13 45V15h7l10 17 10-17h7v30h-7V27L30 42 20 27v18Z' fill='white'/%3E%3C/svg%3E">
 <style>*{box-sizing:border-box}
@@ -134,53 +134,6 @@ footer button{gap:6px;color:#b1afac}
 @media(max-width:374px){.shell{width:calc(100% - 18px)}.screen{--mx:15px}#tag{font-size:14px}.actions>*{font-size:14px}.tabs button{gap:6px;padding:5px}.tabs img{width:25%}.tabs b{font-size:12px}.nav{gap:10px}.nav button,#access{font-size:12px}.chapter{letter-spacing:0}.facts{gap:7px}}
 
 
-dialog{color:#171819;background:#f7f5ef;border:0;border-radius:25px;padding:0;max-width:min(94vw,548px);width:100%;max-height:90svh;overflow:auto;box-shadow:0 26px 100px #0009;color-scheme:light}
-dialog[open]{animation:sheetin .32s var(--ease)}
-@keyframes sheetin{from{opacity:.15;transform:translateY(15px) scale(.97)}to{opacity:1;transform:none}}
-dialog::backdrop{background:#000a;backdrop-filter:blur(8px)}
-.sheet{padding:26px 34px 31px}
-.sheetTop{font-size:11px;letter-spacing:.13em;gap:10px}
-.sheetTop button{margin-left:auto;border:1px solid #ceccc7;border-radius:50%;width:36px;height:36px;justify-content:center}
-.sheetTop svg{width:18px;height:18px}
-.sheetTop button:hover{background:#e2e0d9}
-.sheet h2{font-size:28px;letter-spacing:-.04em;margin-top:17px;line-height:1.29}
-#sheetIntro{font-size:15px;color:#595953;line-height:1.65;margin:10px 0 22px}
-.sheet form label,.fieldTitle{font-size:14px;font-weight:bold;display:block;margin:14px 0 8px}
-.sheet input,.pwdValue{font:600 17px/1.4 Consolas,monospace;width:100%;background:#fff;color:#171819;border:1px solid #c4c3be;border-radius:10px;padding:16px 15px;outline-color:#191918}
-.sheet input::placeholder{font:400 15px Arial,"Microsoft YaHei",sans-serif;color:#797771}
-.sheetAction,.sheet .primary{min-height:50px;border-radius:10px;font-size:16px;background:#1a1a1a;color:white;width:100%;padding:0 10px;gap:8px}
-.sheetAction:hover,.sheet .primary:hover{background:#353536}
-#formError{min-height:24px;line-height:1.4;margin:7px 0;font-size:13px;color:#b3261e}
-.fine{font-size:13px;line-height:1.65;color:#68665f;margin-top:14px}
-.subrow{display:flex;align-items:center;justify-content:space-between;margin-top:17px;gap:18px;flex-wrap:wrap}
-.subrow button,.inlineLink{font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
-.inlineLink svg{width:14px;height:14px;margin-left:5px;vertical-align:-2px}
-.pwdValue{user-select:all;cursor:text;word-break:break-all;line-height:1.6;font-size:18px;margin-bottom:14px}
-.list{display:flex;flex-direction:column;gap:8px}
-.list button{display:flex;justify-content:space-between;align-items:center;background:#eae8e1;text-align:left;padding:14px 15px;border-radius:9px;font-size:15px;font-weight:600}
-.list span{color:#155b48;font-size:12px}
-.list button:hover{background:#dbd9d2}
-.heading{margin:20px 0 6px;border-top:1px solid #cfcec8;padding-top:15px;font-weight:bold;font-size:16px}
-.sheet ol,.sheet ul{margin:12px 0 18px;padding-left:23px;font-size:15px;line-height:1.65}
-.sheet li{margin-top:8px}
-.guideText{font-size:15px;line-height:1.7;color:#3c3c37}
-.codebox{background:#ebe9e1;font:13px/1.55 Consolas,monospace;border-radius:8px;word-break:break-all;padding:12px 15px;margin:12px 0}
-.sheet a:focus-visible,.sheet button:focus-visible{outline-color:#cd3c2b}
-#notice{position:fixed;z-index:9;bottom:24px;left:50%;transform:translateX(-50%);border-radius:9px;padding:12px 19px;background:#f8f7f0;color:#181818;pointer-events:none;opacity:0;transition:opacity .2s;font-size:14px;box-shadow:0 5px 21px #0004}
-#notice.show{opacity:1}
-.sheet .notice{font-size:13px;color:#12634b;margin-top:9px;min-height:18px}
-@media(max-width:640px){dialog{max-width:calc(100vw - 28px);max-height:91svh;border-radius:21px}.sheet{padding:19px 21px 24px}.sheet h2{font-size:24px}.sheetTop{font-size:10px}.sheetTop button{width:34px;height:34px}.sheetTop b{max-width:76%}.sheet input{font-size:16px}.subrow{gap:14px}.sheet ol{padding-left:19px}.sheet li{font-size:14px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.grant{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:13px 0;border-top:1px solid #d2d0c9}
-.grant a,.grant-copy{background:#191a19;color:#fdfbf6;font-size:14px;font-weight:600;padding:8px 12px;border-radius:8px;white-space:nowrap}
-.grant a{background:transparent;color:#141414;border:1px solid #b2afa7}
-.grant-name{margin-right:auto;font-size:16px;font-weight:650;text-align:left}
-.grant-name svg{height:14px;width:14px;vertical-align:middle}
-#notice{max-width:90vw;width:max-content;text-align:center}
-#password.ready{background:#0e463f99;border-color:#d0fff4ad}
-#password.ready:hover{background:#115446d9}
-.tabs button.granted small:after{content:' ✓';color:#8be3c8;font-size:1.15em}
-@media (max-width:500px){.grant{gap:6px}.grant-name{font-size:14px}.grant-name svg{display:none}.grant a,.grant-copy{padding:7px 8px;font-size:13px}}
 
  #badgeRig{position:absolute;inset:0;width:1600px;height:900px;pointer-events:none;z-index:9;isolation:isolate;perspective:1460px;perspective-origin:1452px 300px}
  #badgeRig .badgeGL{position:absolute;left:698px;top:0;width:902px;height:792px;display:block;max-width:none;pointer-events:none;opacity:0;transition:opacity .14s ease-out;filter:drop-shadow(-5px 9px 10px #0006) drop-shadow(0 2px 2px #0004)}
@@ -206,14 +159,6 @@ dialog::backdrop{background:#000a;backdrop-filter:blur(8px)}
 .passArea{position:absolute;inset:0;overflow:hidden;border-radius:clamp(20px,2.3vw,38px);pointer-events:none;z-index:3;user-select:none}
 #badgeRig{left:calc(100% - 1452px - var(--inset));right:auto;bottom:auto;transform-origin:1452px 0;transform:scale(var(--s))}
 #badgeRig #cordPull{white-space:nowrap}
-.verify{margin-top:18px;padding:14px 16px;border-radius:14px;background:#e9e7df}
-#checkFile{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:bold;letter-spacing:.01em}
-#checkFile svg{width:18px;height:18px;background:#202021;color:#fff;border-radius:50%;padding:2px}
-.verify p{color:#575754;font-size:13px;line-height:1.65;margin:6px 0}
-.verify [data-state=bad]{font-weight:700;color:#ae1f16}
-.verify [data-state=ok]{color:#006441;font-weight:700}
-#windows{border-top:1px solid #0002;margin-top:10px;padding-top:9px;font-size:13px}
-#windows summary{cursor:pointer;font-weight:bold}
 
 .showreel,.showreel video{position:absolute;inset:0;width:100%;height:100%}
 .showreel{z-index:0}
@@ -306,12 +251,102 @@ dialog::backdrop{background:#000a;backdrop-filter:blur(8px)}
 #fallbackAccess small{font:700 .76em Arial;letter-spacing:.055em}
 @media(max-width:640px){#fallbackAccess{right:3.4%;width:21%}#fallbackAccess span{font-size:2.8vw}}
 
-.recover{margin-top:18px;padding:16px;border-radius:12px;background:#e9e7df}
-.recover label{font-size:15px;font-weight:700}.recover div{display:flex;gap:8px}
-.recover p{font-size:13px;color:#454545;line-height:1.55;margin:4px 0 8px}
-.recover input{width:0;flex:1;border:1px solid #ccc;background:white;border-radius:7px;padding:8px;font-size:14px}
-.recover button{padding:0 14px;background:#202124;color:white;border-radius:8px;font-size:14px}
-#restoreMsg{color:#a62016;margin-bottom:0}
+.sheet .recover div{display:flex;gap:8px}.sheet .recover input{flex:1;min-width:0;width:0}#sheetTitle:focus{outline:none}.fileDetail{margin-top:15px}
+
+dialog#dialog{
+ --paper:#f6f3eb;--pale:#c5c4c1;--line:#ffffff1c;--edge:clamp(23px,4.5vw,38px);
+ box-sizing:border-box;color:var(--paper);background:#141416;border:1px solid #ffffff24;
+ border-radius:24px;padding:0;width:min(94vw,596px);max-width:none;max-height:90dvh;
+ box-shadow:0 28px 100px #000b,0 1px 0 #ffffff08 inset;color-scheme:dark;
+ overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#505053 transparent
+}
+#dialog::backdrop{background:#050507ac;backdrop-filter:blur(14px) saturate(.65)}
+#dialog[open]{animation:reveal .22s var(--ease)}
+@keyframes reveal{from{opacity:.2;transform:translateY(12px)}to{opacity:1;transform:none}}
+#dialog::-webkit-scrollbar{width:5px}
+#dialog::-webkit-scrollbar-thumb{background:#454547;border-radius:8px}
+.sheet{padding:0 var(--edge) 30px;background:linear-gradient(162deg,#1e1e20 0,#151517 44%,#131315)}
+.sheetTop{position:sticky;top:0;z-index:5;height:73px;margin:0 calc(var(--edge)*-1);padding:0 var(--edge);background:linear-gradient(105deg,#1e1e20,#1a1a1c);gap:11px;font:600 11px/1 Arial,"Microsoft YaHei",sans-serif;letter-spacing:.15em;color:#dbdad6}
+.sheetTop .dot{background:#fa4235;box-shadow:0 0 15px #e6352960}
+.sheetTop #close{margin-left:auto;height:36px;width:36px;border:1px solid #ffffff35;border-radius:50%;justify-content:center;color:#eeede8;background:#fff1}
+#close svg{width:18px;height:18px}
+.sheetTop #close:hover{background:#fffc;color:#181819}
+.sheet h2{margin:0;font-size:clamp(28px,4vw,36px);letter-spacing:-.045em;font-weight:780;line-height:1.25}
+#sheetIntro{font-size:15px;color:var(--pale);line-height:1.7;margin:10px 0 20px;text-wrap:pretty}
+#sheetIntro:empty{margin:0;height:18px}
+.sheet .guideText,.sheet .fine,.sheet p{font-size:14px;line-height:1.7;color:var(--pale);text-wrap:pretty}
+.sheet .fine{font-size:13px;color:#adacaa;margin-top:16px}
+.sheet .heading{font-size:15px;font-weight:650;color:var(--paper);margin-top:16px;padding-top:16px;border-top:1px solid var(--line);margin-bottom:6px}
+.sheet ol,.sheet .chapters{margin:0 0 14px;padding:0;list-style:none;counter-reset:part}
+.sheet li{position:relative;padding:11px 0 11px 36px;margin:0;border-top:1px solid var(--line);font-size:14px;color:var(--pale);line-height:1.62;counter-increment:part}
+.sheet li:before{content:counter(part,decimal-leading-zero);position:absolute;left:0;top:14px;font:600 12px/1.5 Consolas,monospace;color:#fa6252;letter-spacing:.055em}
+.sheet li strong{display:block;color:var(--paper);font-size:16px;letter-spacing:.01em;line-height:1.5;margin-bottom:3px}
+.sheet .chapters li{padding-block:17px}
+.sheet .chapters li:before{top:20px}
+.sheet .chapters li:last-child{padding-bottom:0}
+.sheet .chapters{margin-bottom:0}
+.sheet .sheetAction,.sheet a.primary,.sheet #codexGuide,.sheet .recover button,.grant-copy{min-height:45px;background:var(--paper);color:#131315;font-size:15px;font-weight:680;padding:0 16px;gap:9px;justify-content:center;align-items:center;display:flex;border-radius:10px}
+.sheet .sheetAction,.sheet a.primary{width:100%;margin-top:15px}
+.sheet input,.sheet .pwdValue,.sheet #instruction,.sheet .codebox{display:block;font:500 15px/1.65 Consolas,"Microsoft YaHei",monospace;word-break:break-all;padding:12px 15px;border:1px solid #ffffff2e;border-radius:10px;background:#0c0c0e;color:#f8f6f0}
+.sheet .pwdValue{user-select:all;font-size:19px;letter-spacing:.035em;cursor:text;text-align:center;padding:20px 10px}
+.sheet #instruction{width:100%;min-height:36vh;resize:vertical}
+.sheet input::placeholder{color:#969597;font:400 14px Arial,"Microsoft YaHei",sans-serif}
+.sheet .codebox{margin:9px 0 0;font-size:12px;color:#c7c7c5;user-select:all}
+.sheet .subrow{display:flex;justify-content:space-between;align-items:center;gap:12px 17px;flex-wrap:wrap;margin-top:19px}
+.sheet .subrow button,.sheet a.inlineLink{font-size:14px;line-height:1.6;font-weight:550;color:#dfdeda;text-decoration:none;border-bottom:1px solid #ffffff4d;padding-bottom:1px}
+.sheet a.inlineLink svg{width:14px;height:14px;vertical-align:-2px}
+.sheet .subrow button:hover,.sheet a.inlineLink:hover{color:#fff;border-color:#fff}
+.sheet .verify{margin:12px 0 0;padding:0;background:none;display:grid;grid-template-columns:1fr 1fr;column-gap:10px}
+.sheet #checkFile,.sheet #codexGuide{padding:0 10px;min-height:46px;font-size:14px;margin:0;justify-content:center;gap:7px}
+.sheet #checkFile{display:flex;align-items:center;color:var(--paper);border:1px solid #ffffff40;background:#ffffff09;border-radius:10px}
+.sheet #checkFile svg{width:17px;height:17px;border:1px solid #fff8;background:transparent;color:#fff;border-radius:50%;padding:1px}
+.sheet #codexGuide{order:-1}
+.sheet #result{grid-column:1/-1;grid-row:2;text-align:center;margin:8px 0 12px;font-size:12px;color:#afaeab}
+.sheet #result[data-state=ok]{color:#9ae0c5}
+.sheet #result[data-state=bad],.sheet #restoreMsg{color:#ff9686}
+.sheet .verify #windows{grid-column:1/-1;margin-top:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.sheet details{border-top:1px solid var(--line)}
+.sheet summary{display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;font-size:14px;font-weight:600;min-height:43px}
+.sheet summary::-webkit-details-marker{display:none}
+.sheet summary:after{content:'+';font:400 21px Arial;color:#bbb}
+.sheet details[open] summary:after{content:'−'}
+.sheet details p{font-size:13px;padding-bottom:10px;margin:0}
+.sheet input[hidden]{display:none}
+.sheet .recover{background:transparent;border-top:1px solid var(--line);border-radius:0;margin-top:17px;padding:18px 0 0}
+.sheet .recover label{font-size:16px;font-weight:650}
+.sheet .recover p{color:#b9b8b6;margin:6px 0 13px;font-size:13px}
+.sheet .recover input{padding:10px 14px;font-size:16px}
+.sheet .recover button{padding:0 22px}
+.sheet #restoreMsg:empty{display:none}
+.sheet .grant{gap:10px;display:flex;align-items:center;padding:15px 0;border-top:1px solid var(--line)}
+.grant-name{font-size:15px;font-weight:600;margin-right:auto;text-align:left}
+.grant-name svg{width:13px;height:13px;vertical-align:-1px}
+.sheet .grant a,.sheet .grant-copy{min-height:37px;white-space:nowrap;padding:0 12px;display:flex;align-items:center;font-size:13px;border-radius:8px;font-weight:600}
+.sheet .grant a{color:#ededeb;border:1px solid #fff4}
+.sheet a.primary:hover,.sheet .sheetAction:hover,.sheet #codexGuide:hover,.sheet .recover button:hover,.grant-copy:hover{background:#fff}
+.sheet .grant a:hover,.sheet #checkFile:hover{background:#fff2}
+.sheet #close:focus{outline:none}
+.sheet :is(button,a,input,textarea):focus-visible,.sheet #close:focus-visible{outline:2px solid #fc796c;outline-offset:2px}
+.sheet .sheetTop #close:focus:not(:focus-visible){outline:none}
+#notice{position:fixed;z-index:9;bottom:24px;left:50%;transform:translateX(-50%);border-radius:9px;padding:12px 19px;background:#f8f7f0;color:#181818;pointer-events:none;opacity:0;transition:opacity .2s;font-size:14px;box-shadow:0 5px 21px #0004;max-width:90vw;width:max-content;text-align:center}
+#notice.show{opacity:1}
+#password.ready{background:#0e463f99;border-color:#d0fff4ad}
+#password.ready:hover{background:#115446d9}
+.tabs button.granted small:after{content:' ✓';color:#8be3c8;font-size:1.15em}
+@media(max-width:550px){
+ dialog#dialog{--edge:21px;width:calc(100vw - 24px);max-height:92dvh;border-radius:20px}
+ .sheet{padding-bottom:23px}.sheetTop{height:62px;font-size:10px}.sheet h2{font-size:26px}
+ #sheetIntro{font-size:14px;margin:9px 0 15px}
+ .sheet li{padding-left:29px;font-size:13.5px}
+ .sheet li strong{font-size:15px}
+ .sheet #checkFile,.sheet #codexGuide{font-size:13px;padding:0 5px;gap:5px}
+ .sheet .verify{gap:0 7px}
+ .sheet .subrow{gap:9px}.sheet .subrow button,.sheet a.inlineLink{font-size:13px}
+ .sheet .grant{gap:6px}.grant-name{font-size:14px}.grant-name svg{display:none}.sheet .grant a,.sheet .grant-copy{padding:0 8px;font-size:13px}
+ .sheet .pwdValue{font-size:16px}.sheet .recover button{padding:0 15px}
+}
+@media(max-width:400px){.sheet .verify{grid-template-columns:1fr;row-gap:8px}.sheet #result{grid-row:3;margin:0 0 5px}.sheet #checkFile,.sheet #codexGuide{min-height:41px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head><body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -448,7 +483,7 @@ function setupFilms(){
 }
 function verification(t){
  const box=document.createElement('div');box.className='verify';
- box.innerHTML='<button id="checkFile">'+icon('done')+' 校验已下载的安装包</button><input type="file" id="candidate" accept=".exe" hidden><p id="result" role="status">只在本机读取文件，不会上传。</p><button id="codexGuide">'+icon('copy')+' 复制给 Codex 安装</button><details id="windows"><summary>Windows 提示「已保护你的电脑」？</summary><p>当前安装包尚无发布者签名。先选「不运行」，核对下载来源，使用本页检查文件，再用 Microsoft Defender 扫描。校验一致仅代表文件与发布版相同。</p><p>点「更多信息」可查看应用信息。仅在确认来源可信、扫描无异常且设备允许时，按 Windows 提示决定是否继续。若文件不一致、扫描报警或设备策略禁止，请停止安装，不要关闭系统防护。</p></details>';
+ box.innerHTML='<button id="checkFile">'+icon('done')+' 校验安装包</button><input type="file" id="candidate" accept=".exe" hidden><p id="result" role="status">只在本机读取文件，不会上传。</p><button id="codexGuide">'+icon('copy')+' 复制给 Codex 安装</button><details id="windows"><summary>Windows 出现保护提示怎么办？</summary><p>当前安装包尚无发布者签名。先选「不运行」，核对下载来源，使用本页检查文件，再用 Microsoft Defender 扫描。校验一致仅代表文件与发布版相同。</p><p>点「更多信息」可查看应用信息。仅在确认来源可信、扫描无异常且设备允许时，按 Windows 提示决定是否继续。若文件不一致、扫描报警或设备策略禁止，请停止安装，不要关闭系统防护。</p></details>';
  box.querySelector('#codexGuide').onclick=e=>copyInstall(e.currentTarget);
  const input=box.querySelector('input'),btn=box.querySelector('button'),output=box.querySelector('#result');
  btn.onclick=()=>{input.value='';input.click()};
@@ -596,7 +631,7 @@ function modal(kicker,title,descr,html){
  sheet.innerHTML=html;
  if(!dlg.open){previousFocus=document.activeElement;dlg.showModal()}
  dlg.scrollTop=0;
- const focus=sheet.querySelector('input:not([hidden]):not(#restore)')||$('close');focus.focus({preventScroll:true});
+ $('sheetTitle').tabIndex=-1;$('sheetTitle').focus({preventScroll:true});
 }
 $('close').onclick=close;
 dlg.addEventListener('cancel',e=>{e.preventDefault();close()});
@@ -631,11 +666,11 @@ window.addEventListener('pagehide',()=>{if(index>=0)lockAll(true)});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkAge()});
 function gate(t){
  const other=answers.size>0;
- modal('MANJU　/　ACCESS PASS',other?'此工具未授权':'使用专属链接安装',other?'当前专属链接未包含「'+t.name+'」。':'公开页面提供安装包下载。打开分享人发来的专属链接，即可直接复制安装密码，无需输入授权码。',
- '<p class="guideText">请从原始消息打开完整链接。刷新网页、手动锁定或打开 10 分钟后，再次打开原专属链接即可恢复授权。</p>'+
+ modal('MANJU　/　ACCESS PASS',other?'此工具未授权':'使用专属链接安装',other?'当前专属链接未包含「'+t.name+'」。':'打开收到的专属链接，即可复制安装密码。公开页也可以下载安装包。',
+ '<p class="guideText">授权有效期为 10 分钟。刷新或锁定后，重新打开原链接即可恢复。</p>'+
  (other?'<div class="subrow"><button id="backList">查看已授权工具</button></div>':'')+
- '<div class="recover"><label for="restore">经过访问提示后未解锁？</label><p>把收到的完整专属链接粘贴到这里。只在本机识别，不上传。</p><div><input type="password" id="restore" placeholder="粘贴专属链接" autocomplete="off" spellcheck="false"><button id="restoreBtn">解锁</button></div><p id="restoreMsg" role="status"></p></div>'+
- '<p class="fine">专属链接相当于安装凭证，请勿转发给未授权人员。</p>');
+ '<div class="recover"><label for="restore">恢复授权</label><p>如果访问提示打断了解锁，可在这里粘贴完整链接。仅在本机识别。</p><div><input type="password" id="restore" placeholder="粘贴专属链接" autocomplete="off" spellcheck="false"><button id="restoreBtn">解锁</button></div><p id="restoreMsg" role="status"></p></div>'+
+ '<p class="fine">请只将专属链接分享给获授权的人。</p>');
  $('restoreBtn').onclick=()=>{
   const raw=$('restore').value.trim();$('restore').value='';
   try{
@@ -674,7 +709,7 @@ $('access').onclick=()=>{checkAge();if(answers.size)grantList();else gate()};
 function details(){
  const t=active(),home=t.url.split('/releases/')[0];
  modal('MANJU　/　'+t.eng,t.name,t.intro,'<p class="guideText">'+t.about+'</p><div class="heading">可以这样开始</div><p class="guideText">“'+t.demo+'”</p>'+
- '<div class="heading">Windows x64　·　'+t.version+'　·　'+size(t)+'</div><div class="codebox">'+t.url.split('/').pop()+'<br><br>SHA-256<br>'+t.digest.slice(7)+'</div>'+
+ '<details class="fileDetail"><summary>安装包信息　·　'+t.version+'　·　'+size(t)+'</summary><div class="codebox">'+t.url.split('/').pop()+'<br>Windows x64　·　SHA-256<br>'+t.digest.slice(7)+'</div></details>'+
  '<a href="'+t.url+'" class="primary" target="_blank" rel="noreferrer noopener">'+icon('get')+'下载安装包</a>'+
  '<div class="subrow"><a class="inlineLink" href="'+home+'#readme" rel="noreferrer noopener" target="_blank">完整使用说明 '+icon('ext')+'</a><button id="copyUrl">复制下载链接</button><button id="usePass">安装密码</button></div>');
  verification(t);
@@ -684,16 +719,17 @@ $('more').onclick=details;
 $('download').addEventListener('click',()=>{$('guide').click()});
 $('guide').onclick=()=>{
  const t=active();
- modal('MANJU　/　GET STARTED','安装指南','当前选择　'+t.name+'　'+t.version,
- '<ol><li>在 64 位 Windows 电脑上安装并登录 Codex 桌面端。手机上可以先复制下载链接，发送给自己的电脑。</li><li>点击「下载安装包」，下载 EXE 文件。在下方选择文件，核对是否与发布版一致。</li><li>从分享人发来的专属链接打开本页，点击「复制安装密码」，将密码粘贴到安装程序。</li><li>选择新的空文件夹，保留原有作品和旧版目录。安装后用 Codex 打开整个新文件夹。</li></ol><div class="heading">这款工具还需要什么？</div><p class="guideText">'+t.require+'</p><div class="subrow"><button id="info">查看工具详情</button><button id="copyUrl">复制下载链接</button><button id="usePass">查看安装密码</button></div>');
+ modal('MANJU　/　GET STARTED','安装指南',t.name+'　/　'+t.version+'　/　Windows x64',
+ '<ol><li>在电脑上下载对应版本，选择下方「校验安装包」核对文件。</li><li>打开专属链接，点击「复制安装密码」，在安装向导中粘贴。</li><li>选一个新建的空文件夹。安装完成后，用 Codex 打开整个目录。</li></ol>'+
+ '<details><summary>使用前需要准备什么？</summary><p>'+t.require+'</p></details>'+
+ '<div class="subrow"><button id="info">工具详情</button><button id="copyUrl">复制下载链接</button><button id="usePass">查看安装密码</button></div>');
  verification(t);
  $('info').onclick=details;$('copyUrl').onclick=()=>copyText(t.url,$('copyUrl'));$('usePass').onclick=openPassword;
 };
-$('privacy').onclick=()=>modal('MANJU　/　DISTRIBUTION','下载与授权说明','四款工具的安装包均来自漫剧文创中心在 GitHub 的公开发布页。','<div class="heading">下载与安装</div><p class="guideText">下载无需 GitHub 账号，安装需要对应版本的密码。本页面仅提供 Windows x64 版本。如在微信内无法下载，请在电脑浏览器中打开。</p><div class="heading">通行证</div><p class="guideText">单项链接只解锁对应工具，全套链接解锁四款。链接可以重复使用，收到链接的人都能取得相应密码，请勿公开。解锁后，本页会从地址栏移除凭证。10 分钟后自动锁定，重新打开原链接即可恢复。已复制的内容仍在设备剪贴板中。</p><div class="heading">创作与账号</div><p class="guideText">使用在线模型或生成平台需要本人的账号和额度，部分服务可能产生费用。请只提交有权使用的素材，具体要求见各工具的使用说明。</p>');
-
-
-
-
+$('privacy').onclick=()=>modal('MANJU　/　DISTRIBUTION','下载与授权说明','漫剧文创中心　/　AI 创作工具集',
+ '<ol class="chapters"><li><strong>下载与安装</strong>四款 Windows x64 安装包均发布在 GitHub，下载无需登录。若微信内无法下载，请在电脑浏览器打开。安装时需要对应版本的密码。</li>'+
+ '<li><strong>专属链接</strong>单项链接只解锁一款，全套链接解锁四款。持有链接的人都能再次获取密码，请勿公开转发。页面会隐藏链接中的凭证，10 分钟后自动锁定。已复制的内容仍留在剪贴板。</li>'+
+ '<li><strong>账号与费用</strong>在线创作使用你自己的模型或平台账号，部分服务按用量收费。请只上传有权使用的素材。</li></ol>');
 $('fallbackAccess').onclick=openPassword;
 function codexPrompt(t){
  const file=t.url.split('/').pop();
